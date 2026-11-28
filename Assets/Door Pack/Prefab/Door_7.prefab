@@ -21,7 +21,7 @@ GameObject:
   - component: {fileID: 4739028642209042}
   - component: {fileID: 33731391866257800}
   - component: {fileID: 23599724311062264}
-  - component: {fileID: 64946868153978244}
+  - component: {fileID: 64970931557532390}
   m_Layer: 0
   m_Name: Frame
   m_TagString: Untagged
@@ -55,7 +55,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4227889827151656}
   m_Layer: 0
-  m_Name: Door_1_White
+  m_Name: Door_7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -149,7 +149,7 @@ MeshRenderer:
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: f85f527d128d113488c6db9bd3a05227, type: 2}
+  - {fileID: 2100000, guid: bd80f80a6935c344d9a2fd09922241c7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -181,7 +181,7 @@ MeshRenderer:
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: f85f527d128d113488c6db9bd3a05227, type: 2}
+  - {fileID: 2100000, guid: bd80f80a6935c344d9a2fd09922241c7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -253,7 +253,7 @@ MeshFilter:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1130637451439872}
   m_Mesh: {fileID: 4300000, guid: 670e9ab602834f049b0dac77d6a298d8, type: 3}
---- !u!64 &64946868153978244
+--- !u!64 &64970931557532390
 MeshCollider:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}

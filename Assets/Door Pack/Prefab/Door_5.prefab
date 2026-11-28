@@ -55,7 +55,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4227889827151656}
   m_Layer: 0
-  m_Name: Door_5_White
+  m_Name: Door_5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

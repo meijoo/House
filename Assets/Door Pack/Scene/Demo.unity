@@ -406,7 +406,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1949671195395142, guid: a119e130096f5df45a4eefc45b1a0264, type: 3}
       propertyPath: m_Name
-      value: Door_7_White
+      value: Door_7
       objectReference: {fileID: 0}
     - target: {fileID: 4227889827151656, guid: a119e130096f5df45a4eefc45b1a0264, type: 3}
       propertyPath: m_RootOrder

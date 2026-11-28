@@ -55,7 +55,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4227889827151656}
   m_Layer: 0
-  m_Name: Door_12_White
+  m_Name: Door_11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -149,7 +149,7 @@ MeshRenderer:
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 6efbe782c14701c4a8da5b5a514aa28b, type: 2}
+  - {fileID: 2100000, guid: 355ff4be955826d409cea47fdfecf921, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -181,7 +181,7 @@ MeshRenderer:
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 6efbe782c14701c4a8da5b5a514aa28b, type: 2}
+  - {fileID: 2100000, guid: 355ff4be955826d409cea47fdfecf921, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
